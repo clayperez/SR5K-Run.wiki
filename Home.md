@@ -6,7 +6,7 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 * Build registration form
 * Load trailer (day before at least)
 
-#### Registration Form :page_facing_up:
+#### :page_facing_up: Registration Form
 The 5K Registration form is built by Angel -- this section needs information from her on the specific traits that the 5K needs in their form. (section incomplete)
 
 #### Day-Of
