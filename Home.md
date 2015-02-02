@@ -25,9 +25,7 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 * Print and laminate chips
 * Test-Run
 
-## Equipment Needs
-* Trailer
-* Arch
+## Timing Equipment Needs
 * 4x2 finish mats (8)
 * 1x4 remote mats (4)
 * iPad Tower
@@ -40,5 +38,9 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 * 2 Tables
 * 2 popups
 * Cones
-* Ladder
 * Wheelbarrel
+
+## EXTRA Equipment Needs
+* Trailer
+* Arch
+* Ladder
