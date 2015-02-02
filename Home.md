@@ -1,0 +1,41 @@
+## Overview
+For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics for the Santa Rosa 5K on St. Patricks day. The event is owned and operated by Santa Rosa Parks and Recreation. Bike Monkey needs to provide the staff, equipment and logistics for managing this area of the event.
+
+## Schedule
+#### Before
+* Load trailer (day before at least)
+
+#### Day-Of
+* Set up arch
+* Set up timing points
+* Test Timing
+* Race starts at 3:00pm
+* Results for awards ceremony
+* Tear-Down
+
+## Staff Needs
+* 4 Setup-Teardown crew
+* Same 4 people for 
+
+## Prep
+* Any Mandatory software updates (varies)
+* Refurbish Cables and Antennas
+* Print and laminate chips
+* Test-Run
+
+## Equipment Needs
+* Arch
+* 4x2 finish mats (8)
+* 1x4 remote mats (4)
+* iPad Tower
+* 2 Laptops
+* 2 Routers
+* 2 Hotspots
+* 4 iPads
+* 4 Batteries
+* 1 generator
+* 2 Tables
+* 2 popups
+* Cones
+* Ladder
+* Wheelbarrel
