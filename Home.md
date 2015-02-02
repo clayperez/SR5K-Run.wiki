@@ -3,7 +3,8 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 
 ## Schedule
 #### Before
-* Build registration form--Open by December 5th (unconfirmed)
+* Build registration form
+* Registration opens 90 days before event-date (see event site for date)
 * Load trailer (day before at least)
 
 #### :page_facing_up: Registration Form
