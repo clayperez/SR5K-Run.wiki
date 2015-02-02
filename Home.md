@@ -48,4 +48,5 @@ The 5K Registration form is built by Angel -- this section needs information fro
 ## EXTRA Equipment Needs
 * Trailer
 * Arch
+* Rope or Straps for raising
 * Ladder
