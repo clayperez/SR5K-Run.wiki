@@ -13,9 +13,11 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 * Results for awards ceremony
 * Tear-Down
 
-## Staff Needs
-* 4 Setup-Teardown crew
-* Same 4 people for 
+## Staff Needs 
+* 1 person to load the trailer (1 day or more before the event)
+* 1 Timing Expert (At the event)
+* 4 Setup-Teardown crew (At the event)
+* Same 5 people for rest of the day (At the event)
 
 ## Prep
 * Any Mandatory software updates (varies)
@@ -24,6 +26,7 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 * Test-Run
 
 ## Equipment Needs
+* Trailer
 * Arch
 * 4x2 finish mats (8)
 * 1x4 remote mats (4)
