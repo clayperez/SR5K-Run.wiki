@@ -24,6 +24,7 @@ The 5K Registration form is built by Angel -- this section needs information fro
 * 1 Timing Expert (At the event)
 * 4 Setup-Teardown crew (At the event)
 * Same 5 people for rest of the day (At the event)
+* 1 person to unload the trailer and re-stock at the warehouse (after the event)
 
 ## Prep
 * Any Mandatory software updates (varies)
