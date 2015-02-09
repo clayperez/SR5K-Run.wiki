@@ -7,3 +7,4 @@ This event is owned by the City of Santa Rosa. We're not responsible for a lot o
 * Volunteers
 * Audio
 * Customer Service
+* Ordering of race number and timing chips 
