@@ -5,7 +5,8 @@ For the Santa Rosa 5K Bike Monkey provides race timing and finish line logistics
 #### Before
 * Build registration form
 * Registration opens 90 days before event-date (see event site for date)
-* Load trailer (day before at least)
+* Load trailer (day before at latest)
+* Convey course information to key people (info that participants want to know - course map, where things are, rest stops, etc). (final meeting before event at latest)
 
 #### :page_facing_up: Registration Form
 The 5K Registration form is built by Angel -- this section needs information from her on the specific traits that the 5K needs in their form. (section incomplete)
